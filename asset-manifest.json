@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/ecom/static/css/main.3d39765f.css",
+    "main.js": "/ecom/static/js/main.23c4fb62.js",
+    "static/js/453.675a189f.chunk.js": "/ecom/static/js/453.675a189f.chunk.js",
+    "static/media/phone.jpg": "/ecom/static/media/phone.6e493269f8cdd8792dd5.jpg",
+    "index.html": "/ecom/index.html",
+    "main.3d39765f.css.map": "/ecom/static/css/main.3d39765f.css.map",
+    "main.23c4fb62.js.map": "/ecom/static/js/main.23c4fb62.js.map",
+    "453.675a189f.chunk.js.map": "/ecom/static/js/453.675a189f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3d39765f.css",
+    "static/js/main.23c4fb62.js"
+  ]
+}
